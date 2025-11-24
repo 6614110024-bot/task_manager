@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+pubspec.lock
+.vscode/
+.idea/
+*.iml
+*.json
+coverage/
+*.lcov
